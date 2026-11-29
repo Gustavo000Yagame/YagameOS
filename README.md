@@ -7,7 +7,7 @@
 <img src="https://img.shields.io/badge/Buildroot-LTS-CC5500?style=for-the-badge&logo=buildroot&logoColor=white" />
 <img src="https://img.shields.io/badge/Graphics-DRM%2FKMS%20%2F%20SDL2-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
 
-*A minimalist embedded operating system built on high-performance gaming and retro emulation..*
+*A minimalist embedded Linux operating system built on high-performance gaming and retro emulation.*
 
 </div>
 
