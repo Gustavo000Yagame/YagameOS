@@ -40,26 +40,26 @@
     </td>
     <td width="50%" valign="top">
 
-### 🧩 Hardware Alvo
+### 🧩 Target Hardware
 * **SoC:** Broadcom BCM2837 (Quad-core 1.2GHz ARM Cortex-A53)
-* **Arquitetura:** `armhf` (ARMv7 32-bit otimizado)
+* **Architecture:** `armhf` (Optimized 32-bit ARMv7)
 * **GPU:** VideoCore IV @ 300MHz (OpenGL ES 2.0 / DRM/KMS)
-* **RAM:** 1GB LPDDR2 (Compartilhada)
-* **Saída de Vídeo:** HDMI nativo sem X11/Wayland
+* **RAM:** 1GB LPDDR2 (shared with GPU)
+* **Video Output:** Native HDMI, without X11/Wayland
 
     </td>
   </tr>
 </table>
 
 ```
-🚀 Principais Características
-Boot Instantâneo: Sem gerenciadores de boot pesados (como U-Boot) ou initramfs no MVP.
+🚀 Main Features
+Instant Boot: No heavy bootloader (like U-Boot) or initramfs in the MVP
 
-Gráficos Diretos: Sem servidores gráficos pesados (X11/Wayland). A aplicação desenha direto na controladora de vídeo via DRM/KMS.
+Direct Graphics: No heavy graphics servers (X11/Wayland). The application renders directly on the video controller via DRM/KMS.
 
-Userland Otimizado: Compilação nativa em 32-bit (armhf) para garantir compatibilidade máxima com dynarecs de emuladores.
+Optimized Userland: Native 32-bit (armhf) compilation to ensure maximum compatibility with emulator dynarecs.
 
-Sistema Resiliente: Estrutura pronta para rootfs em modo somente-leitura para evitar corrupção de dados ao desligar na tomada.
+Resilient System: Pre-configured rootfs structure in read-only mode to avoid data corruption in case of sudden power-loss.
 
 📁 Estrutura do Repositório
 Plaintext
