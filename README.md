@@ -61,20 +61,20 @@ Optimized Userland: Native 32-bit (armhf) compilation to ensure maximum compatib
 
 Resilient System: Pre-configured rootfs structure in read-only mode to avoid data corruption in case of sudden power-loss.
 
-📁 Estrutura do Repositório
+📁 Repository Structure
 Plaintext
 YagameOS/
-├── buildroot/          # Base do sistema de compilação LTS
-├── yagame-external/    # Configurações de board, pacotes e device tree
-├── yagame/             # Código-fonte da aplicação e interface (C/C++)
-└── scripts/            # Automação de builds e geração de imagem
+├── buildroot/          # Buildroot LTS Base Build System
+├── yagame-external/    # Board Configuration, Packages and Device Tree
+├── yagame/             # Application and UI Source Code (C/C++)
+└── scripts/            # Build Automation and Image Generation
 
-🛠️ Status do Desenvolvimento
-[x] Fase 0: Setup do ambiente WSL2, compilação cruzada e validação de boot serial no hardware.
+🛠️ Development Status
+[x] Stage 0: WSL2 environment setup, cross-compilation and serial boot validation on hardware.
 
-[ ] Fase 1: Integração do subsistema gráfico SDL2 e primeiro loop de renderização.
+[ ] Stage 1: SDL2 graphics subsystem integration and initial rendering loop.
 
-[ ] Fase 2: Implementação do gerenciador de entradas (uinput / controles).
+[ ] Stage 2: Input manager implementation (uinput / controllers).
 
 ```
 
