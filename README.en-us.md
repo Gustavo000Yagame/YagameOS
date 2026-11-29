@@ -7,15 +7,15 @@
 <img src="https://img.shields.io/badge/Buildroot-LTS-CC5500?style=for-the-badge&logo=buildroot&logoColor=white" />
 <img src="https://img.shields.io/badge/Graphics-DRM%2FKMS%20%2F%20SDL2-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
 
-*Um sistema operacional embarcado minimalista e focado em alta performance para jogos e retroemulação.*
+*A minimalist embedded operating system built on high-performance gaming and retro emulation..*
 
 </div>
 
 ---
 
-## ⚡ O que é o YagameOS?
+## ⚡ What is YagameOS?
 
-O **YagameOS** foi desenhado do zero para extrair o máximo do hardware limitado do **Raspberry Pi 3 (armhf)**. Em vez de usar distros pesadas cheias de serviços desnecessários, ele roda um **kernel Linux customizado** direto sobre o hardware, inicializando em segundos com uma interface gráfica própria via **DRM/KMS e SDL2**.
+**YagameOS** was designed from scratch to get the most out of the limited **Raspberry Pi 3 (armhf)** hardware. Instead of using heavy distros full of unnecessary tools, it runs a **customized Linux kernel** directly on the hardware, booting in a few seconds with its own graphic interface powered by **DRM/KMS and SDL2**.
 
 <img width="1425" height="900" alt="image" src="https://github.com/user-attachments/assets/1e3753fd-c81e-4f8e-b174-c55574bcc16f" /> 
 
